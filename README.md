@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/parth052007/leetcode-solutions/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/parth052007/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/parth052007/leetcode-solutions/tree/master/0035-search-insert-position) |
+| [0040-combination-sum-ii](https://github.com/parth052007/leetcode-solutions/tree/master/0040-combination-sum-ii) |
 | [0049-group-anagrams](https://github.com/parth052007/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0064-minimum-path-sum](https://github.com/parth052007/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/parth052007/leetcode-solutions/tree/master/0066-plus-one) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/parth052007/leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0040-combination-sum-ii](https://github.com/parth052007/leetcode-solutions/tree/master/0040-combination-sum-ii) |
 | [0090-subsets-ii](https://github.com/parth052007/leetcode-solutions/tree/master/0090-subsets-ii) |
 ## Newton's Method
 |  |
